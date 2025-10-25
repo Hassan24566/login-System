@@ -85,6 +85,6 @@ if (usernameSpan && savedName) {
 }
 if(logoutButton){
     logoutButton.addEventListener("click",function(){
-        window.location.href = "login.html";
+        window.location.href = "index.html";
     })
 }
