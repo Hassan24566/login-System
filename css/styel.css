@@ -1,0 +1,33 @@
+body{
+    background-color: #24353F;
+}
+h1{
+    font-size: 45px;
+    font-weight: 400;
+    color: #17A2B8;
+}
+input{
+    color: white !important;
+    background-color: transparent !important;
+}
+input::placeholder{
+    color: #CED4DA !important;
+}
+
+button.btn1{
+    color: #17A2B8;
+    border-color: #17A2B8;
+}
+div.content,nav,div.home_content{
+    box-shadow: 0px 0px 20px 2px rgba(0, 0, 0, 0.671);
+}
+button.btn1:hover{
+    background-color: #17A2B8 !important;
+}
+.logoutt{
+    border: 2px solid orange;
+}
+button.logoutt:hover{
+    background-color: orange !important;
+    color: white;
+}
